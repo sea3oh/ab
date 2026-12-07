@@ -1,0 +1,52 @@
+[
+    {
+        "file":  "truck-maz-snow-loading.jpg",
+        "subject":  "Погрузка снега в самосвал МАЗ",
+        "alt":  "Ковш погрузчика сбрасывает снег в красный самосвал МАЗ на заснеженной городской улице",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_MAZ_truck_hauling_snow,_Feb_2026_04.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "truck-maz-5551.jpg",
+        "subject":  "Самосвал МАЗ-5551",
+        "alt":  "Синий самосвал МАЗ-5551 с зелёным кузовом едет по дороге",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:MAZ-5551_dump_truck_in_Minsk.jpg",
+        "author":  "Homoatrox",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "truck-maz-53352.jpg",
+        "subject":  "Бортовой автомобиль МАЗ-53352",
+        "alt":  "Белый бортовой автомобиль МАЗ-53352 с зелёным кузовом и тентом стоит на площадке",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:MAZ-53352_restyled_(front_view).jpg",
+        "author":  "Kirill Borisenko",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "truck-kamaz-65115.jpg",
+        "subject":  "Самосвал КАМАЗ-65115",
+        "alt":  "Оранжевый самосвал КАМАЗ-65115 с высоким кузовом едет по дороге",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Самосвал_Камаз-65115.jpg",
+        "author":  "Алексей ААВ.",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "truck-kamaz-65115-winter.jpg",
+        "subject":  "КАМАЗ-65115 с оборудованием Bucher H5",
+        "alt":  "Оранжевый КАМАЗ-65115 с отвалом и пескоразбрасывателем Bucher H5 на зимней улице",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_Kamaz-65115_with_Bucher_H5_salt_spreader,_Feb_2025_01.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    }
+]
